@@ -76,5 +76,8 @@
       "prettier --write"
     ]
   },
+  "engines": {
+    "node": "26.x"
+  },
   "packageManager": "yarn@3.6.1"
 }
