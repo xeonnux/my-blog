@@ -65,7 +65,8 @@
     "@opentelemetry/resources": "1.13.0",
     "@opentelemetry/sdk-trace-base": "1.13.0",
     "@opentelemetry/sdk-trace-node": "1.13.0",
-    "@opentelemetry/semantic-conventions": "1.13.0"
+    "@opentelemetry/semantic-conventions": "1.13.0",
+    "tar": "^8.0.0"
   },
   "lint-staged": {
     "*.+(js|jsx|ts|tsx)": [
